@@ -1,0 +1,6 @@
+# fprf-f1e6f9
+*.pyc
+tmp/
+*.log
+.venv/
+# p2d4-4aa8

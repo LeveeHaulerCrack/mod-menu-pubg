@@ -1,0 +1,7 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# 9ybc-4c27
